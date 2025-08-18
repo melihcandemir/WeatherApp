@@ -171,7 +171,7 @@ document.addEventListener("keydown", function (e) {
 });
 
 // Add some popular cities for quick testing
-const popularCities = ["İstanbul", "Ankara", "İzmir", "Bursa", "Antalya"];
+const popularCities = ["İstanbul", "Ankara", "İzmir", "Sakarya"];
 
 // Add click-to-search functionality for popular cities (optional enhancement)
 function addPopularCitiesHints() {
